@@ -22,7 +22,13 @@ Both with my supervisor, Dr. B. S. Raghavendra.
 
 | Repository | What it is |
 |---|---|
-| [signals-to-cervical-ai](https://github.com/B-SHUBHAKER/signals-to-cervical-ai) | Runnable lessons from basic Python through signals, machine learning, CNNs, sequence models and modern architectures to medical imaging metrics. Every lesson checks its own result; CI runs them all |
+| [signals-to-cervical-ai](https://github.com/B-SHUBHAKER/signals-to-cervical-ai) | Runnable lessons from basic Python through signals, machine learning, CNNs, sequence models and modern architectures to medical imaging metrics |
+| [image-processing-from-scratch](https://github.com/B-SHUBHAKER/image-processing-from-scratch) | Filtering, Sobel, Otsu, histogram equalisation, morphology, connected components and bilinear resize in NumPy, each checked against OpenCV |
+| [texture-features-from-scratch](https://github.com/B-SHUBHAKER/texture-features-from-scratch) | GLCM and Haralick statistics, LBP (uniform, riu2), HOG and Gabor kernels, checked against published examples and OpenCV |
+| [screening-metrics](https://github.com/B-SHUBHAKER/screening-metrics) | Sensitivity and specificity with Wilson intervals, PPV against prevalence, AUC with DeLong intervals, weighted kappa, McNemar, calibration |
+| [attention-modules-pytorch](https://github.com/B-SHUBHAKER/attention-modules-pytorch) | SE, CBAM and ECA attention blocks written from the papers, with parameter-count and behaviour tests |
+
+Every repository runs its own tests on each change.
 
 ### Tools
 
