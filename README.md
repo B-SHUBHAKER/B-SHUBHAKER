@@ -3,7 +3,7 @@
 Doctoral research scholar, Electronics and Communication Engineering, NIT Karnataka (Surathkal),
 and Assistant Professor at AJ Institute of Engineering and Technology, Mangaluru.
 
-[Google Scholar](https://scholar.google.com/citations?user=JHldvj4AAAAJ) · [ORCID](https://orcid.org/0000-0003-0912-4088) · [LinkedIn](https://www.linkedin.com/in/b-shubhaker-49122373)
+[Google Scholar](https://scholar.google.com/citations?user=JHldvj4AAAAJ) · [ORCID](https://orcid.org/0000-0003-0912-4088) · [ResearchGate](https://www.researchgate.net/profile/Bandari-Shubhaker) · [LinkedIn](https://www.linkedin.com/in/b-shubhaker-49122373)
 
 I work on deep learning for cervical cancer screening (colposcopy and Pap cytology), with one rule
 running through it: measure a model the way it would meet a new clinic. That means finding
